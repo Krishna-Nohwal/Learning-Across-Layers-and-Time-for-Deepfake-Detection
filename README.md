@@ -92,5 +92,12 @@ For Stage 2, each tapped layer supplies a sequence of frame CLS features. A memo
 ## Citation
 
 ```bibtex
-TODO
+@InProceedings{Nohwal_2026_ACCV,
+    author    = {Nohwal, Krishna and Soni, Pawan and Kanhangad, Vivek},
+    title     = {Learning Across Layers and Time for Deepfake Detection},
+    booktitle = {Proceedings of the Asian Conference on Computer Vision (ACCV)},
+    month     = {December},
+    year      = {2026},
+    pages     = {3377-3398}
+}
 ```
