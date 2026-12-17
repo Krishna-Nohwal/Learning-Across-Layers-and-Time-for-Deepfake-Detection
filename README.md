@@ -1,6 +1,10 @@
 # Learning Across Layers and Time for Deepfake Detection
 (Accepted at the 18th Asian Conference on Computer Vision (ACCV) 2026)
 
+<p align="center">
+  <img src="assets/poster.png" alt="Poster" width="700">
+</p>
+
 **Learning Across Layers and Time for Deepfake Detection** proposes a two-stage video deepfake detector built on DINOv3-Large.
 
 ## Table of Contents
